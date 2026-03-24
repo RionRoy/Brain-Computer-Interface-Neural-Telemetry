@@ -1,0 +1,230 @@
+%-------------------------
+% FINAL ATS-OPTIMIZED TECHNICAL RESUME
+%-------------------------
+
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage{latexsym}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{afterpage} % for page break control
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.1in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+
+\titleformat{\section}
+  {\scshape\large\vspace{-4pt}}
+  {}{0em}{}[\titlerule\vspace{-4pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom Commands
+%-------------------------
+
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+  \item
+  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4}
+  \end{tabular*}
+}
+\newcommand{\resumeProject}[2]{
+  \item \textbf{#1} \\ \small #2
+}
+\newcommand{\listStart}{\begin{itemize}[leftmargin=0.15in,itemsep=2pt]}
+\newcommand{\listEnd}{\end{itemize}}
+
+\begin{document}
+\justifying
+
+%-------------------------
+% HEADER
+%-------------------------
+
+\begin{center}
+{\Huge \textbf{Rion Roy}} \\
+
++91 7907832298 \;|\;
+\href{mailto:rion.roy@btech.christuniversity.in}{rion.roy@btech.christuniversity.in} \;|\;
+\href{https://www.linkedin.com/in/rionroy10/}{LinkedIn} \;|\;
+\href{https://github.com/RionRoy}{GitHub}
+\end{center}
+
+%-------------------------
+% PROFESSIONAL SUMMARY
+%-------------------------
+
+\section{Professional Summary}
+
+Aspiring Software Engineer with hands-on experience in developing practical solutions, prototyping LLM-powered features, and building Python-based utilities. Skilled in integrating advanced models, evaluating outputs for accuracy and consistency, and testing workflows for edge cases. Experienced in collaborating with teams to implement features, support quality assurance, and create production-ready solutions. Passionate about delivering reliable and efficient software while enhancing user experience through innovative automation and intelligent systems.
+
+%-------------------------
+% EDUCATION
+%-------------------------
+
+\section{Education}
+
+\begin{itemize}[leftmargin=0.15in]
+\item
+\textbf{Christ University, Bangalore} \hfill Aug 2022 -- Present \\
+B.Tech in Computer Science (Artificial Intelligence \& Machine Learning)
+
+\item
+\textbf{Navajyothi Senior Secondary School, India} \hfill 2020 -- 2022 \\
+Class 12th, Senior Secondary Certificate (Science)
+
+\item
+\textbf{Jawahar Navodaya Vidyalaya, India} \hfill 2018 -- 2020 \\
+Class 10th, Secondary School Certificate, 91.6\%
+
+\item
+\textbf{Indian School Muscat, Oman} \\
+Primary Schooling
+\end{itemize}
+
+%-------------------------
+% EXPERIENCE
+%-------------------------
+
+\section{Professional Experience}
+
+\begin{itemize}[leftmargin=0.15in]
+
+\item
+\textbf{MagicBox Cybersec Pvt Ltd} \hfill Feb 2026 -- Present \\
+Cyber Security Intern --- Forensic \& Threat Research
+
+\begin{itemize}
+\item Collaborated with a team of 10-15 members to develop and simulate a comprehensive cybersecurity playbook covering multiple attack scenarios.  
+\item Executed digital forensic investigations on Windows event logs, network traffic, and system artifacts to uncover Indicators of Compromise (IoCs).  
+\item Performed vulnerability assessments and penetration tests (VAPT) in controlled lab environments.  
+\item Developed Python automation scripts for log parsing, anomaly detection, and threat intelligence extraction.  
+\item Analyzed malware behavior patterns and attack vectors; contributed to structured threat modeling documentation.  
+\item Streamlined SOC incident response workflows and created actionable documentation.  
+\end{itemize}
+
+\item
+\textbf{Oasis Infobyte} \hfill Jun 2025 -- Jul 2025 \\
+Python Developer Intern --- Data Analytics Automation
+
+\begin{itemize}
+\item Created automated pipelines for data preprocessing, validation, and transformation using Pandas and NumPy.  
+\item Reduced manual review workload by 30\% through process automation and workflow enhancements.  
+\item Improved performance of large dataset operations using vectorized computation and efficient memory management.  
+\item Supported analytics workflows aligned with anomaly detection and structured reporting.  
+\end{itemize}
+
+\item
+\textbf{Acmegrade} \hfill Apr 2024 -- May 2024 \\
+AI / ML Intern
+
+\begin{itemize}
+\item Built CNN-based image classification models using TensorFlow and Keras.  
+\item Applied hyperparameter tuning, regularization, and data augmentation to enhance model generalization.  
+\item Evaluated models using accuracy, precision, recall, and confusion matrices for robust performance.  
+\end{itemize}
+
+\end{itemize}
+
+%-------------------------
+% TECHNICAL PROJECTS
+%-------------------------
+
+\section{Technical Projects}
+
+\begin{itemize}[leftmargin=0.15in]
+
+\item
+\textbf{Autonomous SOC Analyst --- LLM-Powered Log Intelligence System}
+
+\begin{itemize}
+\item Planned and implemented a fully local AI-powered SOC assistant using Llama 3 (8B) integrated with Retrieval-Augmented Generation (RAG).  
+\item Created FAISS-based vector database indexing for rapid retrieval of structured system and network logs.  
+\item Built custom log parsers for anomaly detection and IoC identification.  
+\item Integrated Ollama-based local LLM inference to generate structured incident summaries and remediation guidance.  
+\item Developed a Streamlit dashboard for real-time log ingestion and SOC automation, achieving log analysis in under 2 seconds without external APIs.  
+\end{itemize}
+
+\item
+\textbf{CardioAI --- Deep Learning ECG Diagnostic System}
+
+\begin{itemize}
+\item Engineered a 1D-CNN time-series classification model achieving 92\%+ accuracy across 50+ arrhythmia classes.  
+\item Processed 21,000+ PTB-XL ECG signals using normalization, segmentation, and augmentation.  
+\item Enhanced inference latency to under 300 ms for near real-time predictions.  
+\item Deployed an interactive Streamlit interface for visualizing predictions.  
+\end{itemize}
+
+\item
+\textbf{EEG-Based Brain-Computer Interface --- Real-Time Motor Imagery Decoding}
+
+\begin{itemize}
+\item Developed a real-time Brain-Computer Interface (BCI) using Python to translate motor imagery EEG signals into digital commands.
+\item Engineered a machine learning pipeline using MNE-Python for Common Spatial Pattern (CSP) feature extraction and a tuned Support Vector Machine (SVM), achieving over 93\% validation accuracy.
+\item Built a live Streamlit dashboard integrated with Plotly to visualize real-time EEG waveforms and model prediction confidences.
+\item Implemented an interactive Pygame simulation driven by a TensorFlow/Keras Convolutional Neural Network (CNN) to facilitate low-latency live system control.
+\end{itemize}
+
+\end{itemize}
+%-------------------------
+% TECHNICAL SKILLS
+%-------------------------
+
+\section{Technical Skills}
+
+\begin{itemize}[leftmargin=0.15in]
+\resumeItem{Programming: Python, SQL}
+\resumeItem{Machine Learning / AI: Deep Learning, CNN, SVM, Time-Series Modeling, Anomaly Detection, Hyperparameter Optimization, Model Evaluation, RAG Systems}
+\resumeItem{LLM \& NLP Systems: Llama 3, Ollama, FAISS, Vector Databases, Prompt Engineering, LLM-Driven Automation}
+\resumeItem{Cybersecurity: Digital Forensics, Log Analysis, Vulnerability Assessment (VAPT), Threat Modeling, IoC Analysis, SOC Automation}
+\resumeItem{Tools \& Libraries: TensorFlow, Keras, Scikit-learn, Pandas, NumPy, MNE-Python, Streamlit, Pygame, Plotly, Git}
+\end{itemize}
+
+%-------------------------
+% CERTIFICATIONS
+%-------------------------
+
+\section{Certifications}
+
+\begin{itemize}[leftmargin=0.15in]
+\resumeItem{CISCO Networking Basics}
+\resumeItem{Introduction to Cybersecurity}
+\resumeItem{CISCO Packet Tracer}
+\resumeItem{Neural Networks and Deep Learning --- DeepLearning.AI}
+\resumeItem{Introduction to Generative AI --- Google}
+\end{itemize}
+
+%-------------------------
+% ACHIEVEMENTS \& EXTRACURRICULARS
+%-------------------------
+
+\section{Achievements \& Extracurriculars}
+
+\begin{itemize}[leftmargin=0.15in]
+\resumeItem{Black Belt in Karate}
+\resumeItem{First Place --- School-Level Chess Competition}
+\resumeItem{Winner --- NetWitness Educon (Technical Competition)}
+\resumeItem{Volunteer --- Christites Association of Science and Humanities (C.A.S.H)}
+\resumeItem{Multiple Extempore and Recitation Awards}
+\resumeItem{Passionate about Reading and Analytical Literature}
+\end{itemize}
+
+\end{document}
